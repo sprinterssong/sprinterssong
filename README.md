@@ -23,6 +23,10 @@
 - [축구선수·유소년 스피드 트레이닝과 첫 3보 가속 원리](https://ssenbody-official.vercel.app/speed.html)
 - [성장기 유소년 근력운동과 부상 예방: YPD 모델 및 2023~2026 스포츠의학 근거](https://ssenbody-official.vercel.app/youth-ypd.html)
 - [수원 스포츠재활 · 3D 체형교정 · 5단계 정밀 평가 시스템](https://ssenbody-official.vercel.app/rehab.html)
+- [축구선수 햄스트링·십자인대(ACL) 부상 예방과 복귀 기준](https://ssenbody-official.vercel.app/hamstring-acl.html)
+- [VBT 속도기반 트레이닝 · 중량 슬레드 · 인시즌 유지와 테이퍼링](https://ssenbody-official.vercel.app/vbt-strength.html)
+- [『쎈바디 운동 바이블』 공식 소개](https://ssenbody-official.vercel.app/bible.html)
+- [Official English Profile (Song Jeong-hoon / SSENBODY)](https://ssenbody-official.vercel.app/en.html)
 
 ## 공식 채널
 - **공식 홈페이지:** https://ssenbody-official.vercel.app/
